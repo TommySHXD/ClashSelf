@@ -15,3 +15,7 @@ DOMAIN-SUFFIX,cdn.seagm.com
 # Grindr
 DOMAIN-SUFFIX,grindr.com
 DOMAIN-KEYWORD,grindr
+
+# Jack'd
+DOMAIN-SUFFIX,jackd.com
+DOMAIN-KEYWORD,jackd
