@@ -11,3 +11,7 @@ DOMAIN-SUFFIX,ddys.tv
 DOMAIN-SUFFIX,seagm.com
 DOMAIN-SUFFIX,member.seagm.com
 DOMAIN-SUFFIX,cdn.seagm.com
+
+# Grindr
+DOMAIN-SUFFIX,grindr.com
+DOMAIN-KEYWORD,grindr
